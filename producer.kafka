@@ -1,0 +1,10 @@
+PRODUCER vscode
+
+key: 1
+ 
+topic: testtopic
+{
+    "firstName": "{{name.findName}}",
+    "lastName": "{{name.lastName}}",
+    "comment": "{{random.words}}"
+}

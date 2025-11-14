@@ -1,0 +1,4 @@
+CONSUMER consumer-group-vscode
+topic: testtopic
+partitions: 0
+from: 0
